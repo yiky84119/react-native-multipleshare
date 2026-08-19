@@ -1,3 +1,5 @@
+
+
 # react-native-multipleshare
 支持分享多张图片到微信Wechat QQ 朋友圈，支持本地图片和网络图片
 
@@ -28,5 +30,8 @@ await MultipleShare.share(array, MultipleShare.Module.WECHAT, MultipleShare.Scen
 
 //QQ会话分享
 await MultipleShare.share(array, MultipleShare.Module.QQ, MultipleShare.Scene.SESSION);
+
+//QQ空间分享
+await MultipleShare.share(array, MultipleShare.Module.QQ, MultipleShare.Scene.TIMELINE);
 
 ```
